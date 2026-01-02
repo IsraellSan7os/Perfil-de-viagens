@@ -1,0 +1,27 @@
+:root {
+  --background-default: #F5F4F0;
+  --border-primary: #D9D9D9;
+
+  --text-primary: #1B1B1B;
+  --text-secondary: #333333;
+  --text-tertiary: #696969;
+  --text-headline: #E1624F;
+
+
+  --accent-blue: #0C51A7;
+  --accent-orange: #E95E10;
+  --accent-pink: #E5245E;
+  --accent-purple: #591B98;
+
+  --font-family-base: 'Open Sans', sans-serif;
+
+  --font-h1: 36px;
+  --font-h2: 32px;
+  --font-h3: 28px;
+  --font-headline: 16px;
+  --font-paragraph: 16px;
+  --font-subtitle: 16px;
+
+  --weight-regular: 400;
+  --weight-bold: 700;
+}
