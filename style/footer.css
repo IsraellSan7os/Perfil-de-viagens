@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Alice&display=swap');
+
+footer {
+    text-align: center;
+    margin-top: 65px;
+    font-size: var(--font-paragraph);
+    line-height: 150%;
+    font-family: "Alice", serif;
+
+    img {
+        vertical-align: middle;
+    }
+
+}
