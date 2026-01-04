@@ -6,9 +6,74 @@
         text-transform: uppercase;
     }
 
-    h2{
+    h2 {
         font-size: var(--font-h2);
         color: var(--text-primary);
         padding-block: 2px 8px;
     }
+
+    p {
+        margin-bottom: 64px;
+    }
+}
+
+.card-travel {
+    img {
+        width: 1120px;
+        height: 350px;
+        border-radius: 28px;
+    }
+
+    h3 {
+        font-size: var(--font-h3);
+        color: var(--text-primary);
+        margin-block: 20px 4px;
+    }
+
+    p {
+        font-weight: var(--weight-regular);
+        margin-bottom: 20px;
+    }
+
+    span {
+        font-weight: var(--weight-bold);
+        font-size: var(--font-paragraph);
+    }
+
+    ul {
+        margin-bottom: 48px;
+
+        li {
+            color: var(--accent-blue);
+            font-size: var(--font-paragraph);
+            margin-left: -15px;
+            font-weight: var(--weight-bold);
+        }
+
+        li::marker {
+            color: black;
+        }
+    }
+
+    .color-purple {
+        color: var(--accent-purple);
+    }
+
+
+    .color-pink {
+        color: var(--accent-pink);
+
+    }
+
+    .color-orange {
+        color: var(--accent-orange);
+    }
+
+
+}
+
+.paragraph {
+    margin-top: -24px;
+    text-align: center;
+    font-size: var(--font-paragraph);
 }
